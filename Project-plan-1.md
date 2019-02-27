@@ -1,4 +1,4 @@
-# Predict WildFires
+# Predict WildFires 
 
 ### Cloud Computing project:              
 **Professor: Choi, Baek-Yound**
@@ -33,10 +33,12 @@ We will be using NASA fire information and predict the wildfire alert range for 
 ### Technologies:
 Angular 7 for creating the web pages.
 
-### Sample Data:
+### Sample NASA FIRMS API Data:
 for last 24 hours:
+![](https://github.com/sindhusha-t/Predict-WildFires-/raw/master/Documentation/Screenshots/NASA%20sample%20data.PNG)
 
 ### Use Case Diagram:
+![](https://github.com/sindhusha-t/Predict-WildFires-/raw/master/Documentation/Screenshots/Use_case_diagram.png)
 
 ### Links:
 [NASA FIRMS API](https://firms.modaps.eosdis.nasa.gov/web-services/)
