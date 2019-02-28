@@ -1,7 +1,7 @@
 # Predict WildFires 
 
 ### Cloud Computing project:              
-**Professor: Choi, Baek-Yound**
+**Professor: Choi, Baek-Young**
 
 ### Team Members:
 Sindhusha Tiyyagura    
